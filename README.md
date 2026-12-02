@@ -441,6 +441,7 @@ The SDLC is a structured process for planning, creating, testing, and deploying 
 - [Agile Manifesto](https://agilemanifesto.org/) — The original 12 principles of Agile
 - [PMI – Project Management Institute](https://www.pmi.org/) — Global PM standards body
 - [CMMI Institute](https://cmmiinstitute.com/) — Capability Maturity Model Integration
+- [PMLyceum](https://pmlyceum.com) — Free PMP study guide and 1,000 free practice questions with explanations.
 - [ProjectSmart](https://www.projectsmart.co.uk/) — PM articles, tools, and templates
 - [KnowledgeHut PM Blog](https://www.knowledgehut.com/blog/category/project-management)
 
