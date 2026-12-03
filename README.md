@@ -76,6 +76,7 @@
 | [zipBoard](https://zipboard.co) | Bug tracking and visual feedback for web projects | `Free` (1 project) / From `$39/mo` |
 | [Conyso Cadence](https://conyso.com/cadence.html) | CPM scheduler with Monte Carlo risk simulation and EVM support; imports Primavera P6 & MS Project | `Free` |
 | [Stacks](https://getstacksapp.com) | Private, self-hosted project management for tasks and teams | `Self-hosted` |
+| [GitGumbo](https://gitgumbo.com) | Kanban boards for GitHub or GitLab issues, showing each linked PR/MR's pipeline and review state on the card | `Free` / From `$9/user` |
 | [Phabricator](https://www.phacility.com) ⚠️ | Open-source dev tools suite — *archived 2021, community forks available* | `Free` · Self-hosted |
 
 ---
