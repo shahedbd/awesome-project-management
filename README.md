@@ -18,6 +18,7 @@
 1. [Design & Documentation Tools](#-design--documentation-tools)
 1. [Communication Tools](#-communication-tools)
 1. [Productivity Tools](#-productivity-tools)
+1. [AI Skills](#-ai-skills)
 1. [Password Management Tools](#-password-management-tools)
 1. [Cloud Storage](#️-cloud-storage)
 1. [Version Control / SCM](#-version-control--scm)
@@ -147,6 +148,12 @@
 - [Google Keep](https://keep.google.com) — Quick notes and reminders
 - [Joplin](https://joplinapp.org) — Open-source note-taking with Markdown support
 - [Azendoo](https://www.azendoo.com) — Task and project tracking with integrations
+
+---
+
+## 🤖 AI Skills
+
+- [Awesome Project Management Skills](https://github.com/jsconu/awesome-project-management-skills) — Curated list of AI agent skills for project, program and PMO work
 
 ---
 
