@@ -425,6 +425,7 @@ The SDLC is a structured process for planning, creating, testing, and deploying 
 - [Project Management Professional (PMP)®](https://www.pmi.org/certifications/types/project-management-pmp)
 - [Certified Associate in Project Management (CAPM)®](https://www.pmi.org/certifications/types/certified-associate-capm)
 - [PMI Risk Management Professional (PMI-RMP)®](https://www.pmi.org/certifications/types/risk-management-rmp)
+- [PMPRocket](https://www.pmprocket.com/) - Free PMP practice questions, mock exam and study guides aligned to PMBOK 8.
 
 ### Other Frameworks
 - [PRINCE2](https://en.wikipedia.org/wiki/PRINCE2)
