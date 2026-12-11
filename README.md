@@ -75,6 +75,7 @@
 | [Lavagna](https://lavagna.io) | Open-source issue and project management for small teams | `Free` · Self-hosted |
 | [zipBoard](https://zipboard.co) | Bug tracking and visual feedback for web projects | `Free` (1 project) / From `$39/mo` |
 | [Conyso Cadence](https://conyso.com/cadence.html) | CPM scheduler with Monte Carlo risk simulation and EVM support; imports Primavera P6 & MS Project | `Free` |
+| [os.construction XER Viewer](https://os.construction/tools/xer-viewer) | Open Primavera P6 .xer files in the browser: WBS, logic, float, Gantt, Excel export; nothing uploaded | `Free` |
 | [Stacks](https://getstacksapp.com) | Private, self-hosted project management for tasks and teams | `Self-hosted` |
 | [Phabricator](https://www.phacility.com) ⚠️ | Open-source dev tools suite — *archived 2021, community forks available* | `Free` · Self-hosted |
 
