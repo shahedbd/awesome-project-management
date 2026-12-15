@@ -147,6 +147,7 @@
 - [Google Keep](https://keep.google.com) — Quick notes and reminders
 - [Joplin](https://joplinapp.org) — Open-source note-taking with Markdown support
 - [Azendoo](https://www.azendoo.com) — Task and project tracking with integrations
+- [wa2agent](https://wa2agent.link) — Hosted WhatsApp MCP server for Instinct and Muse to find due dates in selected chats
 
 ---
 
