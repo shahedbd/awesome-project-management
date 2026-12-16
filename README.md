@@ -55,6 +55,7 @@
 | [Trello](https://trello.com) | Kanban-style boards, lists, and cards for visual project tracking | `Free` / Paid |
 | [Notion](https://notion.so) | All-in-one workspace: notes, wikis, databases, and planning | `Free` / From `$8/user` |
 | [Basecamp](https://basecamp.com) | Simple, opinionated project management and team communication | `Free trial` / Flat rate |
+| [Windshift](https://windshift.sh) | Self-hosted project management with issue tracking, sprint planning, and roadmaps | `Free` · Open Source |
 | [Wrike](https://www.wrike.com) | Enterprise-grade work management with advanced reporting | `Free` (limited) / Paid |
 | [Airtable](https://airtable.com) | Flexible database-spreadsheet hybrid for any workflow | `Free` (limited) / Paid |
 | [Backlog](https://backlog.com) | Project management + version control for developer teams | `Free` / From `$35/30 users` |
