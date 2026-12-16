@@ -449,6 +449,7 @@ The SDLC is a structured process for planning, creating, testing, and deploying 
 - [CMMI Institute](https://cmmiinstitute.com/) — Capability Maturity Model Integration
 - [ProjectSmart](https://www.projectsmart.co.uk/) — PM articles, tools, and templates
 - [KnowledgeHut PM Blog](https://www.knowledgehut.com/blog/category/project-management)
+- [PMLyceum](https://pmlyceum.com/) — Free PMP study guide, practice questions, and mock exams
 
 ---
 
