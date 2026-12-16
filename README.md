@@ -437,6 +437,7 @@ The SDLC is a structured process for planning, creating, testing, and deploying 
 - [Six Sigma](https://www.sixsigma-institute.org/index.php)
 
 ### PDU Resources (PMP Renewal)
+- [Gururo PDU Calculator](https://gururo.com/tools/pdu-calculator/)
 - [PDU60 – Earn PDUs the Easy Way](https://pdu60.com)
 - [PDUnow – PDUs to Renew Your PMI Credential](https://pdunow.com/)
 
