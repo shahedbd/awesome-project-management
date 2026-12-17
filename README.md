@@ -86,6 +86,7 @@
 ## 📄 Free Templates
 
 - [IT Project Management Toolkit Templates](https://github.com/Valeriia458/IT-Project-Management-Toolkit-Templats)
+- [IT Project Worked Examples](https://github.com/illyria-engine/it-project-worked-examples)
 - [Top Project Management Excel Templates](https://www.smartsheet.com/top-project-management-excel-templates)
 - [Free Task List and Checklist Templates](https://www.smartsheet.com/15-free-task-list-templates)
 - [Free Project Brief Template](https://github.com/kiwi-phantomworks/service-provider-template-kits/blob/main/docs/free-project-brief-template.md)
