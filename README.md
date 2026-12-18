@@ -79,6 +79,7 @@
 | [MPPView](https://mppview.com) | Browser viewer for Microsoft Project .mpp and Primavera .xer files: Gantt chart, task grid, exports | `Free` / From `$9/mo` |
 | [Stacks](https://getstacksapp.com) | Private, self-hosted project management for tasks and teams | `Self-hosted` |
 | [GitGumbo](https://gitgumbo.com) | Kanban boards for GitHub or GitLab issues, showing each linked PR/MR's pipeline and review state on the card | `Free` / From `$9/user` |
+| [mcptask.online](https://mcptask.online) | Task queue and time tracking for people and AI developers; every task ends as a pull request after CI | `Free trial` / From `$14/user` |
 | [Phabricator](https://www.phacility.com) ⚠️ | Open-source dev tools suite — *archived 2021, community forks available* | `Free` · Self-hosted |
 
 ---
