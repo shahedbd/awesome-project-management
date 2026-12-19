@@ -151,6 +151,7 @@
 - [Google Keep](https://keep.google.com) — Quick notes and reminders
 - [Joplin](https://joplinapp.org) — Open-source note-taking with Markdown support
 - [Azendoo](https://www.azendoo.com) — Task and project tracking with integrations
+- [Cotton](https://www.heycotton.app/for/business-operations) — Chrome extension AI assistant: project pages, status answers, dashboard.
 
 ---
 
