@@ -145,12 +145,13 @@
 
 ## ⚡ Productivity Tools
 
-- [Notion](https://www.notion.so) — All-in-one notes, wikis, and task management
-- [OneNote](https://www.onenote.com) — Microsoft's digital notebook
+- [Azendoo](https://www.azendoo.com) — Task and project tracking with integrations
 - [Evernote](https://evernote.com) — Note-taking and organization
 - [Google Keep](https://keep.google.com) — Quick notes and reminders
 - [Joplin](https://joplinapp.org) — Open-source note-taking with Markdown support
-- [Azendoo](https://www.azendoo.com) — Task and project tracking with integrations
+- [Notion](https://www.notion.so) — All-in-one notes, wikis, and task management
+- [OneNote](https://www.onenote.com) — Microsoft's digital notebook
+- [Orkas](https://orkas.ai/agents/commander/?source=gh_pmtools) - Local-first desktop workspace for coordinating project tasks and reviewing AI outputs.
 
 ---
 
