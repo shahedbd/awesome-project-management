@@ -68,6 +68,7 @@
 | [Taskfolk](https://taskfolk.ai) | Project management with humans and AI agents as named members; hosted MCP | `Free` / Pro $3/editor |
 | [Freedcamp](https://freedcamp.com) | Project management for personal and professional use | `Free` / From `$1.49/user` |
 | [Teamwork.com](https://www.teamwork.com) | Client-focused project management with billing features | `Free` (up to 5 users) |
+| [Ancor OS](https://getancor.com) | Agency management: projects, timesheets, capacity, client approvals and live job margin | `Free trial` / Flat rate from `$99/team` |
 | [Microsoft Project](https://www.microsoft.com/en-us/microsoft-365/project/project-management-software) | Enterprise project, resource, and portfolio management | From `$10/user` |
 | [Shortcut](https://shortcut.com) | Project management built specifically for software teams | From `$8.50/user` |
 | [Redbooth](https://redbooth.com) | Flexible PM software with HD video meetings | From `$9/user` |
