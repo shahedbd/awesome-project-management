@@ -109,6 +109,7 @@
 - [Figma](https://www.figma.com) — Collaborative UI/UX design tool
 - [Draw.io (diagrams.net)](https://www.draw.io) — Free diagramming and flowchart tool
 - [Gitbook](https://www.gitbook.com) — Modern documentation platform
+- [Hitet](https://hitet.com) — Visual workspace: whiteboard, docs, kanban and forms
 - [Notion](https://notion.so) — Docs, wikis, and knowledge bases
 - [Sketch](https://www.sketch.com) — macOS-native vector design tool
 - [Penpot](https://penpot.app) — Open-source UI/UX design and prototyping tool
