@@ -53,6 +53,7 @@
 | [Jira](https://www.atlassian.com/software/jira) | Industry-standard issue tracker for software teams | From `$7.75/user` |
 | [Asana](https://asana.com) | Work management platform for goals, projects, and tasks | From `$10.99/user` |
 | [Trello](https://trello.com) | Kanban-style boards, lists, and cards for visual project tracking | `Free` / Paid |
+| [ProjectManagementSoftware.ai](https://projectmanagementsoftware.ai) | Free side-by-side comparison guide of project management platforms, pricing, and team workflows | `Free` |
 | [Notion](https://notion.so) | All-in-one workspace: notes, wikis, databases, and planning | `Free` / From `$8/user` |
 | [Basecamp](https://basecamp.com) | Simple, opinionated project management and team communication | `Free trial` / Flat rate |
 | [Wrike](https://www.wrike.com) | Enterprise-grade work management with advanced reporting | `Free` (limited) / Paid |
