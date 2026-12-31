@@ -106,6 +106,7 @@
 
 ## 🎨 Design & Documentation Tools
 
+- [DESIGN:OS CLI](https://github.com/jangtrinh/design-os) - Free CLI for extracting and maintaining local design systems.
 - [Figma](https://www.figma.com) — Collaborative UI/UX design tool
 - [Draw.io (diagrams.net)](https://www.draw.io) — Free diagramming and flowchart tool
 - [Gitbook](https://www.gitbook.com) — Modern documentation platform
